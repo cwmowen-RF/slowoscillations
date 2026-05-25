@@ -1,0 +1,12 @@
+14/05/2026
+
+First Play with raw data
+Sampling rate = 500 Hz - divided total number of samples by last recorded positive slow wave and got 546
+
+Next steps:
+	  Re-plot data in seconds, plot all known points over-the-top and confirm the sampling rate
+
+	Do initial filtering of data based off current papers
+	
+	Start plotting and understanding wavelets
+
